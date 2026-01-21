@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  sivasai:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-01-21T06:20:03.18415632Z"
+    description: A Helm chart for Kubernetes
+    digest: 980dd085c97a82841197e6c88e4fa5ad2bc7c706e95ca59a27b4a77211ebef98
+    name: sivasai
+    type: application
+    urls:
+    - sivasai-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-01-21T06:20:03.183466153Z"
